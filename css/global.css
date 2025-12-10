@@ -1,0 +1,44 @@
+/* --- GLOBAL STYLES --- */
+:root {
+    --color-principal: #d35400; /* Tono naranja/horneado */
+    --color-secundario: #2c3e50; /* Azul oscuro elegante */
+    --color-fondo: #f8f8f8;
+    --color-blanco: #ffffff;
+    --color-texto: #333;
+}
+
+body {
+    font-family: Arial, sans-serif; /* 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif in some sections - consolidating */
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-texto);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Utilities extracted from inline styles */
+.inline-style-1-8d771006 { background-color: #333; padding: 10px 20px; text-decoration: none; }
+.inline-style-2-f2892a2e { display: none; }
+.inline-style-3-4235bca8 { color: #a00000; }
+.inline-style-4-d4260d2a { width: 60px; }
+.inline-style-5-32f3681e { background-color: #008000; }
+.inline-style-6-dd7272cd { margin-bottom: 30px; }
+.inline-style-7-93420d78 { border:0; }
+.inline-style-8-199b90ca { font-size: 1.2rem; }
+.inline-style-9-2023b4c0 { color: var(--color-secundario); }
+.inline-style-10-c278c280 { height: 50px; }
+.inline-style-11-14011386 { text-align: center; padding: 20px; }
+.inline-style-12-72a68ac3 { text-align: center; }
+.inline-style-13-a35e2c6d { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.inline-style-14-9bd91a97 { width: 300px; margin-bottom: 20px; }
+.inline-style-15-c62ccec0 { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+.inline-style-16-ad11e298 { height: 80px; vertical-align: middle; background-color: rgb(253, 245, 230); }

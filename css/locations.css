@@ -1,0 +1,51 @@
+/* --- LOCATIONS STYLES (Ubicanos) --- */
+
+.ubicanos-container {
+    background: #ffe9ed;
+    padding: 20px;
+    min-height: 80vh;
+}
+
+.ubicanos-h1 {
+    text-align: center;
+    color: #d14b63;
+}
+
+.local {
+    background: white;
+    width: 350px;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+
+.local img {
+    width: 300px;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.local h3 {
+    margin: 0;
+    color: #c03955;
+}
+
+.volver {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    background: #c03955;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.volver:hover {
+    background: #9e2f45;
+}

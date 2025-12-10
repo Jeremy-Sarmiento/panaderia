@@ -1,0 +1,100 @@
+/* --- PRODUCT PAGES STYLES --- */
+
+/* --- PASTELES / PRODUCT LISTS --- */
+.pasteles-section h1 {
+    color: #a00000;
+    font-size: 2.5em;
+    border-bottom: 3px solid #a00000;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin: 30px 0;
+}
+
+.pasteles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pastel-item {
+    border: 1px solid #e0e0e0;
+    padding: 0;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.pastel-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.pastel-image {
+    width: 100%;
+    height: 220px;
+    background-color: #fce4ec;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 0;
+}
+
+.pastel-content {
+    padding: 15px;
+}
+
+.pastel-item h2 {
+    font-size: 1.4em;
+    margin: 10px 0 5px 0;
+    color: #5d0000;
+}
+
+.pastel-item p {
+    font-size: 0.9em;
+    color: #666;
+    min-height: 40px;
+    margin-bottom: 10px;
+}
+
+.pastel-item p.price {
+    font-size: 1.5em;
+    font-weight: 900;
+    color: #008000;
+    margin-bottom: 20px;
+}
+
+.agregar-btn {
+    background-color: #ff9900;
+    color: #333;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s;
+}
+
+.agregar-btn:hover {
+    background-color: #ffb84d;
+}
+
+.carrito-nav-container {
+    padding: 40px;
+}
+
+.ir-carrito-btn {
+    background-color: #a00000;
+    box-shadow: 0 4px 8px rgba(160, 0, 0, 0.3);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}

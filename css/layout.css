@@ -1,0 +1,81 @@
+/* --- LAYOUT STYLES (Header & Footer) --- */
+
+/* --- HEADER / BARRA DE NAVEGACIÓN --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #EEE8D6;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #a00000;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-actions input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.carrito {
+    font-size: 1.2em;
+}
+
+/* --- FOOTER / PIE DE PÁGINA --- */
+.main-footer {
+    padding: 30px 40px;
+    border-top: 1px solid #eee;
+    font-size: 0.9em;
+    background-color: #f1ede1;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-col {
+    flex-basis: 22%;
+}
+
+.footer-col h3 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.footer-col p {
+    margin: 5px 0;
+}
+
+.footer-col ul a:hover {
+    text-decoration: underline;
+}
+
+.libro-dibujo {
+    font-size: 2.5em;
+    margin-top: 10px;
+}
+
+.payment-icons span {
+    margin-right: 10px;
+    font-weight: bold;
+}
