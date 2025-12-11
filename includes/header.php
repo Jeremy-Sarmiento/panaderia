@@ -45,6 +45,7 @@
             if (isset($_SESSION['nombre'])) {
                 echo '<span style="font-weight: bold; color: #a00000;">Hola, ' . htmlspecialchars($_SESSION['nombre']) . '</span>';
                 echo '<a href="#" onclick="logout()" class="mi-cuenta" style="font-size: 0.9em; margin-left: 10px;color: #8d3737ff;">(cerrar sesión)</a>';
+                echo '<a href="mis_pedidos.php" class="mi-cuenta" style="margin-left: 15px;">Mis Pedidos</a>';
             } else {
                 echo '<a href="login.php" class="mi-cuenta">mi cuenta</a>';
             }
